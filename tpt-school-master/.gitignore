@@ -1,0 +1,74 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+/src/generated/prisma
+test-credentials.private.json
+dev.backup.db
+/wise-auth-v2.db
+
+# Local databases and backups
+*.db
+*.db-*
+*.db.*
+*.sqlite
+*.sqlite3
+*.sqlite*
+*.bak
+*.backup*
+
+# Test artifacts
+/playwright-report/
+/test-results/
+
+# Potentially sensitive local files
+/terminal-commands.txt
+
+# Local AI/editor configuration
+.claude/settings.local.json
+
+# Local password and demo utilities
+/reset-admin-password.cjs
+/reset-sarah-password.cjs
+/reset-test-passwords.cjs
+/reset-test-passwords.ts
+/set-demo-passwords.cjs
+/create-demo-parent.cjs
